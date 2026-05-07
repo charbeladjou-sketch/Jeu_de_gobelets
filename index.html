@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeu des Gobelets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Jeu des Gobelets</h1>
+  <p>Choisis un gobelet pour trouver la boule !</p>
+
+  <div class="arena">
+    <!-- Figurine Joueur -->
+    <div id="figurineJoueur" class="figurine">
+      <img src="joueur.png" alt="Joueur">
+      <p>Joueur</p>
+      <p>Score : <span id="scoreJoueur">0</span></p>
+      <p>Tours gagnés : <span id="toursJoueur">0</span></p>
+    </div>
+
+    <!-- Table avec gobelets -->
+    <div class="table">
+      <div id="g1" class="gobelet"></div>
+      <div id="g2" class="gobelet"></div>
+      <div id="g3" class="gobelet"></div>
+      <div class="boule"></div>
+    </div>
+
+    <!-- Figurine Ordinateur -->
+    <div id="figurineOrdi" class="figurine">
+      <img src="ordi.png" alt="Ordinateur">
+      <p>Ordinateur</p>
+      <p>Score : <span id="scoreOrdi">0</span></p>
+      <p>Tours gagnés : <span id="toursOrdi">0</span></p>
+    </div>
+  </div>
+
+  <!-- Zone de message -->
+  <div id="message">Nouvelle partie !</div>
+
+  <!-- Infos tour et choix -->
+  <div id="infos">
+    <p>Tour actuel : <span id="tourActuel">1</span> / 5</p>
+    <p>Choix restants : <span id="choixRestants">10</span></p>
+  </div>
+
+  <!-- Log des actions -->
+  <div id="logOrdi"></div>
+  <div id="logJoueur"></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
